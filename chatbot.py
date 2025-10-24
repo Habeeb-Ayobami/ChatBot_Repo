@@ -6,16 +6,20 @@ import pandas as pd
 import warnings
 import streamlit as st
 import numpy as np
+from nltk.tokenize import sent_tokenize, word_tokenize
+from nltk.corpus import stopwords
+from nltk.stem import WordNetLemmatizer
+import string
 warnings.filterwarnings('ignore')
 #import spacy
 lemmatizer = nltk.stem.WordNetLemmatizer()
 
 
 #download required NLTK data
-#nltk.download('stopwords')
-#nltk.download('punk')
-#nltk.download('wordnet')
-#nltk.download('punkt_tab')
+nltk.download('stopwords')
+nltk.download('punk')
+nltk.download('wordnet')
+nltk.download('punkt_tab')
 
 data = pd.read_csv('Samsung Dialog.txt', sep = ':', header=None)
 
